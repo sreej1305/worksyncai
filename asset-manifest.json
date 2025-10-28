@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/worksyncai/static/css/main.8eefcabb.css",
+    "main.js": "/worksyncai/static/js/main.1bea54c4.js",
+    "index.html": "/worksyncai/index.html",
+    "main.8eefcabb.css.map": "/worksyncai/static/css/main.8eefcabb.css.map",
+    "main.1bea54c4.js.map": "/worksyncai/static/js/main.1bea54c4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8eefcabb.css",
+    "static/js/main.1bea54c4.js"
+  ]
+}
